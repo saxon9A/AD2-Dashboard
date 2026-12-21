@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+data/*.tmp
+# Exports PRSimmo (scores internes) : ne jamais publier
+data/instantanes/
+_ancienne_version_streamlit/

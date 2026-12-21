@@ -1,0 +1,759 @@
+{
+ "source": "API Recherche d'entreprises (recherche-entreprises.api.gouv.fr)",
+ "collecte_le": "2026-12-21",
+ "entreprises": {
+  "304765332": {
+   "categorie": "GE",
+   "nature_juridique": "5599",
+   "date_creation": "1975-01-01",
+   "tranche_effectif_entreprise": "42",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2025": {
+     "ca": 371756711,
+     "resultat_net": 1471363
+    }
+   }
+  },
+  "315065300": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1979-01-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 14,
+   "finances": {
+    "2025": {
+     "ca": 54999503,
+     "resultat_net": -165356
+    }
+   }
+  },
+  "330076159": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1984-06-14",
+   "tranche_effectif_entreprise": "41",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 3,
+   "finances": {
+    "2025": {
+     "ca": 66122714,
+     "resultat_net": -4901024
+    }
+   }
+  },
+  "332642214": {
+   "categorie": "ETI",
+   "nature_juridique": "5202",
+   "date_creation": "1985-05-10",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {}
+  },
+  "337934483": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1986-01-01",
+   "tranche_effectif_entreprise": "42",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 20,
+   "finances": {
+    "2025": {
+     "ca": 236920379,
+     "resultat_net": 6978613
+    }
+   }
+  },
+  "338375454": {
+   "categorie": "ETI",
+   "nature_juridique": "5599",
+   "date_creation": "1986-06-04",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 57,
+   "finances": {
+    "2022": {
+     "ca": 71998799,
+     "resultat_net": 2678027
+    }
+   }
+  },
+  "338519051": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1986-07-08",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2025": {
+     "ca": 29887449,
+     "resultat_net": 546656
+    }
+   }
+  },
+  "339182784": {
+   "categorie": "GE",
+   "nature_juridique": "5699",
+   "date_creation": "1986-09-01",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 45,
+   "finances": {}
+  },
+  "342857273": {
+   "categorie": "ETI",
+   "nature_juridique": "5699",
+   "date_creation": "1987-11-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 9,
+   "finances": {}
+  },
+  "344962246": {
+   "categorie": "ETI",
+   "nature_juridique": "5202",
+   "date_creation": "1988-05-20",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 3,
+   "finances": {
+    "2025": {
+     "ca": 129560798,
+     "resultat_net": 7873269
+    }
+   }
+  },
+  "350381968": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1989-02-13",
+   "tranche_effectif_entreprise": "41",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 3,
+   "finances": {
+    "2025": {
+     "ca": 170848157,
+     "resultat_net": 20236167
+    }
+   }
+  },
+  "352033914": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1989-09-15",
+   "tranche_effectif_entreprise": "42",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2025": {
+     "ca": 198958138,
+     "resultat_net": 17171789
+    }
+   }
+  },
+  "352045454": {
+   "categorie": "GE",
+   "nature_juridique": "5599",
+   "date_creation": "1989-09-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2025": {
+     "ca": 218130567,
+     "resultat_net": 53578348
+    }
+   }
+  },
+  "382837268": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1991-08-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 13,
+   "finances": {
+    "2025": {
+     "ca": 16097192,
+     "resultat_net": -1027476
+    }
+   }
+  },
+  "394274344": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1994-02-25",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 5,
+   "finances": {
+    "2025": {
+     "ca": 135465809,
+     "resultat_net": -34494257
+    }
+   }
+  },
+  "398971903": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "1994-10-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2024": {
+     "ca": 23279479,
+     "resultat_net": 3998622
+    }
+   }
+  },
+  "410835987": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1997-10-01",
+   "tranche_effectif_entreprise": "31",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 4,
+   "finances": {
+    "2024": {
+     "ca": 33273333,
+     "resultat_net": -610089
+    }
+   }
+  },
+  "413370560": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1997-08-07",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2024": {
+     "ca": 27526246,
+     "resultat_net": 1955323
+    }
+   }
+  },
+  "413484981": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1997-08-08",
+   "tranche_effectif_entreprise": "41",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 54,
+   "finances": {
+    "2017": {
+     "ca": 129456724,
+     "resultat_net": 6943976
+    }
+   }
+  },
+  "414908624": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1997-12-11",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2021": {
+     "ca": 27600262,
+     "resultat_net": 6062681
+    }
+   }
+  },
+  "422993154": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1999-07-01",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2025": {
+     "ca": 40423039,
+     "resultat_net": 3891193
+    }
+   }
+  },
+  "431250000": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2000-04-18",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2024": {
+     "ca": 65847000,
+     "resultat_net": -1030000
+    }
+   }
+  },
+  "432680122": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2000-07-23",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 9,
+   "finances": {
+    "2025": {
+     "ca": 46849225,
+     "resultat_net": 1396245
+    }
+   }
+  },
+  "433108404": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "2000-09-07",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 6,
+   "finances": {
+    "2024": {
+     "ca": 108930651,
+     "resultat_net": 3723579
+    }
+   }
+  },
+  "435092978": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2001-03-22",
+   "tranche_effectif_entreprise": "31",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {}
+  },
+  "441716412": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2002-04-19",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 9,
+   "finances": {
+    "2024": {
+     "ca": 51092139,
+     "resultat_net": -1700237
+    }
+   }
+  },
+  "493103592": {
+   "categorie": "ETI",
+   "nature_juridique": "5699",
+   "date_creation": "2006-12-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 12,
+   "finances": {}
+  },
+  "493254643": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2006-12-11",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2025": {
+     "ca": 190595831,
+     "resultat_net": 1802400
+    }
+   }
+  },
+  "497842914": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2007-04-27",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {}
+  },
+  "499208429": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2007-06-21",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2024": {
+     "ca": 30421391,
+     "resultat_net": 1720843
+    }
+   }
+  },
+  "499677649": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2007-07-27",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2021": {
+     "ca": 42861000,
+     "resultat_net": 0
+    }
+   }
+  },
+  "500363254": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2007-10-01",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2024": {
+     "ca": 59351454,
+     "resultat_net": 1903156
+    }
+   }
+  },
+  "501636534": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2007-12-19",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2025": {
+     "ca": 27004737,
+     "resultat_net": 2108216
+    }
+   }
+  },
+  "504201716": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2008-05-19",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {}
+  },
+  "509705737": {
+   "categorie": "ETI",
+   "nature_juridique": "5499",
+   "date_creation": "2008-12-17",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 13,
+   "finances": {}
+  },
+  "510813991": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2009-02-23",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2025": {
+     "ca": 68556297,
+     "resultat_net": 6577130
+    }
+   }
+  },
+  "513692038": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2009-07-03",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2024": {
+     "ca": 66273634,
+     "resultat_net": -5320260
+    }
+   }
+  },
+  "519502462": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2010-01-04",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2025": {
+     "ca": 22402495,
+     "resultat_net": 2117573
+    }
+   }
+  },
+  "534735956": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2011-09-12",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 3,
+   "finances": {
+    "2024": {
+     "ca": 25218786,
+     "resultat_net": 2164678
+    }
+   }
+  },
+  "537819989": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "2011-10-17",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 7,
+   "finances": {
+    "2025": {
+     "ca": 46251083,
+     "resultat_net": 1837869
+    }
+   }
+  },
+  "552051229": {
+   "categorie": "GE",
+   "nature_juridique": "5599",
+   "date_creation": "1955-01-01",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 10,
+   "finances": {
+    "2024": {
+     "ca": 216372726,
+     "resultat_net": -118587703
+    }
+   }
+  },
+  "562033357": {
+   "categorie": "GE",
+   "nature_juridique": "5800",
+   "date_creation": "1956-01-01",
+   "tranche_effectif_entreprise": "41",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2025": {
+     "ca": 15378000000,
+     "resultat_net": 1183000000
+    }
+   }
+  },
+  "582022265": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1958-01-01",
+   "tranche_effectif_entreprise": "42",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 11,
+   "finances": {
+    "2025": {
+     "ca": 596350000,
+     "resultat_net": 18061000
+    }
+   }
+  },
+  "582054862": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1958-01-01",
+   "tranche_effectif_entreprise": "31",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 4,
+   "finances": {
+    "2019": {
+     "ca": 185791853,
+     "resultat_net": 8391572
+    }
+   }
+  },
+  "612035832": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1961-01-01",
+   "tranche_effectif_entreprise": "51",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 71,
+   "finances": {
+    "2025": {
+     "ca": 3875411000,
+     "resultat_net": 1048668000
+    }
+   }
+  },
+  "632032348": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "1963-01-01",
+   "tranche_effectif_entreprise": "41",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 17,
+   "finances": {
+    "2025": {
+     "ca": 215364410,
+     "resultat_net": 16748713
+    }
+   }
+  },
+  "672031739": {
+   "categorie": "ETI",
+   "nature_juridique": "5499",
+   "date_creation": "1900-01-01",
+   "tranche_effectif_entreprise": "31",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2024": {
+     "ca": 72275577,
+     "resultat_net": 2484995
+    }
+   }
+  },
+  "702041526": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "1970-01-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2025": {
+     "ca": 60914247,
+     "resultat_net": 4664929
+    }
+   }
+  },
+  "752220251": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2012-06-06",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 27,
+   "finances": {
+    "2022": {
+     "ca": 8835900,
+     "resultat_net": 2094296
+    }
+   }
+  },
+  "794107326": {
+   "categorie": "PME",
+   "nature_juridique": "5499",
+   "date_creation": "2013-07-01",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2025": {
+     "ca": 40227483,
+     "resultat_net": 1911688
+    }
+   }
+  },
+  "812049948": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2015-06-04",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2024": {
+     "ca": 19389302,
+     "resultat_net": 464292
+    }
+   }
+  },
+  "818300188": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2016-01-01",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 2,
+   "finances": {
+    "2023": {
+     "ca": 0,
+     "resultat_net": -3698174
+    }
+   }
+  },
+  "822949269": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2016-10-04",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2022": {
+     "ca": 0,
+     "resultat_net": 1662297
+    }
+   }
+  },
+  "831208640": {
+   "categorie": "PME",
+   "nature_juridique": "5499",
+   "date_creation": "2017-07-20",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 87,
+   "finances": {
+    "2023": {
+     "ca": 27200615,
+     "resultat_net": 2127859
+    }
+   }
+  },
+  "844845289": {
+   "categorie": "ETI",
+   "nature_juridique": "5710",
+   "date_creation": "2018-12-17",
+   "tranche_effectif_entreprise": "32",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {}
+  },
+  "882104912": {
+   "categorie": "PME",
+   "nature_juridique": "5710",
+   "date_creation": "2020-02-27",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 1,
+   "finances": {
+    "2023": {
+     "ca": 0,
+     "resultat_net": 537122
+    }
+   }
+  },
+  "922039904": {
+   "categorie": "GE",
+   "nature_juridique": "5710",
+   "date_creation": "2022-11-30",
+   "tranche_effectif_entreprise": "22",
+   "annee_tranche": "2024",
+   "nb_etablissements_ouverts": 5,
+   "finances": {
+    "2024": {
+     "ca": 0,
+     "resultat_net": -172505665
+    }
+   }
+  }
+ }
+}

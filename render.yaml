@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: immeubles-prsimmo
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/sante
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: SITE_MOT_DE_PASSE
+        sync: false

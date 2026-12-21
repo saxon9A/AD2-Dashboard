@@ -1,0 +1,2330 @@
+{
+  "01.11Z": [
+    "agriculture"
+  ],
+  "01.12Z": [
+    "agriculture"
+  ],
+  "01.13Z": [
+    "agriculture"
+  ],
+  "01.14Z": [
+    "agriculture"
+  ],
+  "01.15Z": [
+    "agriculture"
+  ],
+  "01.16Z": [
+    "agriculture"
+  ],
+  "01.19Z": [
+    "agriculture"
+  ],
+  "01.21Z": [
+    "agriculture"
+  ],
+  "01.22Z": [
+    "agriculture"
+  ],
+  "01.23Z": [
+    "agriculture"
+  ],
+  "01.24Z": [
+    "agriculture"
+  ],
+  "01.25Z": [
+    "agriculture"
+  ],
+  "01.26Z": [
+    "agriculture"
+  ],
+  "01.27Z": [
+    "agriculture"
+  ],
+  "01.28Z": [
+    "agriculture"
+  ],
+  "01.29Z": [
+    "agriculture"
+  ],
+  "01.30Z": [
+    "agriculture"
+  ],
+  "01.41Z": [
+    "agriculture"
+  ],
+  "01.42Z": [
+    "agriculture"
+  ],
+  "01.43Z": [
+    "agriculture"
+  ],
+  "01.44Z": [
+    "agriculture"
+  ],
+  "01.45Z": [
+    "agriculture"
+  ],
+  "01.46Z": [
+    "agriculture"
+  ],
+  "01.47Z": [
+    "agriculture"
+  ],
+  "01.49Z": [
+    "agriculture"
+  ],
+  "01.50Z": [
+    "agriculture"
+  ],
+  "01.61Z": [
+    "agriculture"
+  ],
+  "01.62Z": [
+    "agriculture"
+  ],
+  "01.63Z": [
+    "agriculture"
+  ],
+  "01.64Z": [
+    "agriculture"
+  ],
+  "01.70Z": [
+    "agriculture"
+  ],
+  "02.10Z": [
+    "agriculture"
+  ],
+  "02.20Z": [
+    "agriculture"
+  ],
+  "02.30Z": [
+    "agriculture"
+  ],
+  "02.40Z": [
+    "agriculture"
+  ],
+  "03.11Z": [
+    "agriculture"
+  ],
+  "03.12Z": [
+    "agriculture"
+  ],
+  "03.21Z": [
+    "agriculture"
+  ],
+  "03.22Z": [
+    "agriculture"
+  ],
+  "05.10Z": [
+    "industries_extractives"
+  ],
+  "05.20Z": [
+    "industries_extractives"
+  ],
+  "06.10Z": [
+    "industries_extractives"
+  ],
+  "06.20Z": [
+    "industries_extractives",
+    "energie"
+  ],
+  "07.10Z": [
+    "industries_extractives"
+  ],
+  "07.21Z": [
+    "industries_extractives"
+  ],
+  "07.29Z": [
+    "industries_extractives"
+  ],
+  "08.11Z": [
+    "industries_extractives"
+  ],
+  "08.12Z": [
+    "industries_extractives"
+  ],
+  "08.91Z": [
+    "industries_extractives"
+  ],
+  "08.92Z": [
+    "industries_extractives"
+  ],
+  "08.93Z": [
+    "industries_extractives"
+  ],
+  "08.99Z": [
+    "industries_extractives"
+  ],
+  "09.10Z": [
+    "industries_extractives"
+  ],
+  "09.90Z": [
+    "industries_extractives"
+  ],
+  "10.11Z": [
+    "agroalimentaire"
+  ],
+  "10.12Z": [
+    "agroalimentaire"
+  ],
+  "10.13A": [
+    "agroalimentaire"
+  ],
+  "10.13B": [
+    "agroalimentaire"
+  ],
+  "10.20Z": [
+    "agroalimentaire"
+  ],
+  "10.31Z": [
+    "agroalimentaire"
+  ],
+  "10.32Z": [
+    "agroalimentaire"
+  ],
+  "10.39A": [
+    "agroalimentaire"
+  ],
+  "10.39B": [
+    "agroalimentaire"
+  ],
+  "10.41A": [
+    "agroalimentaire"
+  ],
+  "10.41B": [
+    "agroalimentaire"
+  ],
+  "10.42Z": [
+    "agroalimentaire"
+  ],
+  "10.51A": [
+    "agroalimentaire"
+  ],
+  "10.51B": [
+    "agroalimentaire"
+  ],
+  "10.51C": [
+    "agroalimentaire"
+  ],
+  "10.51D": [
+    "agroalimentaire"
+  ],
+  "10.52Z": [
+    "agroalimentaire"
+  ],
+  "10.61A": [
+    "agroalimentaire"
+  ],
+  "10.61B": [
+    "agroalimentaire"
+  ],
+  "10.62Z": [
+    "agroalimentaire"
+  ],
+  "10.71A": [
+    "agroalimentaire"
+  ],
+  "10.71B": [
+    "agroalimentaire"
+  ],
+  "10.71C": [
+    "agroalimentaire"
+  ],
+  "10.71D": [
+    "agroalimentaire"
+  ],
+  "10.72Z": [
+    "agroalimentaire"
+  ],
+  "10.73Z": [
+    "agroalimentaire"
+  ],
+  "10.81Z": [
+    "agroalimentaire"
+  ],
+  "10.82Z": [
+    "agroalimentaire"
+  ],
+  "10.83Z": [
+    "agroalimentaire"
+  ],
+  "10.84Z": [
+    "agroalimentaire"
+  ],
+  "10.85Z": [
+    "agroalimentaire"
+  ],
+  "10.86Z": [
+    "agroalimentaire"
+  ],
+  "10.89Z": [
+    "agroalimentaire"
+  ],
+  "10.91Z": [
+    "agroalimentaire"
+  ],
+  "10.92Z": [
+    "agroalimentaire"
+  ],
+  "11.01Z": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.02A": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.02B": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.03Z": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.04Z": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.05Z": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.06Z": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.07A": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "11.07B": [
+    "agroalimentaire",
+    "boissons_vins_spiritueux"
+  ],
+  "12.00Z": [
+    "agroalimentaire"
+  ],
+  "13.10Z": [
+    "textile_habillement"
+  ],
+  "13.20Z": [
+    "textile_habillement"
+  ],
+  "13.30Z": [
+    "textile_habillement"
+  ],
+  "13.91Z": [
+    "textile_habillement"
+  ],
+  "13.92Z": [
+    "textile_habillement"
+  ],
+  "13.93Z": [
+    "textile_habillement"
+  ],
+  "13.94Z": [
+    "textile_habillement"
+  ],
+  "13.95Z": [
+    "textile_habillement"
+  ],
+  "13.96Z": [
+    "textile_habillement"
+  ],
+  "13.99Z": [
+    "textile_habillement"
+  ],
+  "14.11Z": [
+    "textile_habillement",
+    "mode",
+    "maroquinerie_cuir"
+  ],
+  "14.12Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "14.13Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "14.14Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "14.19Z": [
+    "textile_habillement",
+    "mode",
+    "maroquinerie_cuir"
+  ],
+  "14.20Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "14.31Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "14.39Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "15.11Z": [
+    "maroquinerie_cuir"
+  ],
+  "15.12Z": [
+    "textile_habillement",
+    "maroquinerie_cuir",
+    "mode"
+  ],
+  "15.20Z": [
+    "textile_habillement",
+    "mode"
+  ],
+  "16.10A": [
+    "bois_papier"
+  ],
+  "16.10B": [
+    "bois_papier"
+  ],
+  "16.21Z": [
+    "bois_papier"
+  ],
+  "16.22Z": [
+    "bois_papier"
+  ],
+  "16.23Z": [
+    "bois_papier"
+  ],
+  "16.24Z": [
+    "bois_papier"
+  ],
+  "16.29Z": [
+    "bois_papier"
+  ],
+  "17.11Z": [
+    "bois_papier"
+  ],
+  "17.12Z": [
+    "bois_papier"
+  ],
+  "17.21A": [
+    "bois_papier"
+  ],
+  "17.21B": [
+    "bois_papier"
+  ],
+  "17.21C": [
+    "bois_papier"
+  ],
+  "17.22Z": [
+    "textile_habillement",
+    "bois_papier"
+  ],
+  "17.23Z": [
+    "textile_habillement",
+    "bois_papier"
+  ],
+  "17.24Z": [
+    "bois_papier"
+  ],
+  "17.29Z": [
+    "bois_papier"
+  ],
+  "18.11Z": [
+    "imprimerie"
+  ],
+  "18.12Z": [
+    "imprimerie"
+  ],
+  "18.13Z": [
+    "imprimerie"
+  ],
+  "18.14Z": [
+    "imprimerie"
+  ],
+  "18.20Z": [
+    "imprimerie"
+  ],
+  "19.10Z": [
+    "energie"
+  ],
+  "19.20Z": [
+    "energie"
+  ],
+  "20.11Z": [
+    "energie",
+    "chimie_pharmacie"
+  ],
+  "20.12Z": [
+    "chimie_pharmacie"
+  ],
+  "20.13A": [
+    "chimie_pharmacie"
+  ],
+  "20.13B": [
+    "chimie_pharmacie"
+  ],
+  "20.14Z": [
+    "chimie_pharmacie"
+  ],
+  "20.15Z": [
+    "chimie_pharmacie"
+  ],
+  "20.16Z": [
+    "chimie_pharmacie"
+  ],
+  "20.17Z": [
+    "chimie_pharmacie"
+  ],
+  "20.20Z": [
+    "chimie_pharmacie"
+  ],
+  "20.30Z": [
+    "chimie_pharmacie"
+  ],
+  "20.41Z": [
+    "chimie_pharmacie"
+  ],
+  "20.42Z": [
+    "chimie_pharmacie",
+    "cosmetique_parfumerie"
+  ],
+  "20.51Z": [
+    "chimie_pharmacie"
+  ],
+  "20.52Z": [
+    "chimie_pharmacie"
+  ],
+  "20.53Z": [
+    "chimie_pharmacie",
+    "cosmetique_parfumerie"
+  ],
+  "20.59Z": [
+    "chimie_pharmacie"
+  ],
+  "20.60Z": [
+    "chimie_pharmacie"
+  ],
+  "21.10Z": [
+    "chimie_pharmacie"
+  ],
+  "21.20Z": [
+    "chimie_pharmacie"
+  ],
+  "22.11Z": [
+    "plasturgie_caoutchouc"
+  ],
+  "22.19Z": [
+    "plasturgie_caoutchouc"
+  ],
+  "22.21Z": [
+    "plasturgie_caoutchouc"
+  ],
+  "22.22Z": [
+    "plasturgie_caoutchouc"
+  ],
+  "22.23Z": [
+    "plasturgie_caoutchouc"
+  ],
+  "22.29A": [
+    "plasturgie_caoutchouc"
+  ],
+  "22.29B": [
+    "plasturgie_caoutchouc"
+  ],
+  "23.11Z": [
+    "materiaux_construction"
+  ],
+  "23.12Z": [
+    "materiaux_construction"
+  ],
+  "23.13Z": [
+    "materiaux_construction"
+  ],
+  "23.14Z": [
+    "materiaux_construction"
+  ],
+  "23.19Z": [
+    "materiaux_construction"
+  ],
+  "23.20Z": [
+    "materiaux_construction"
+  ],
+  "23.31Z": [
+    "materiaux_construction"
+  ],
+  "23.32Z": [
+    "materiaux_construction"
+  ],
+  "23.41Z": [
+    "textile_habillement",
+    "materiaux_construction"
+  ],
+  "23.42Z": [
+    "materiaux_construction"
+  ],
+  "23.43Z": [
+    "materiaux_construction"
+  ],
+  "23.44Z": [
+    "materiaux_construction"
+  ],
+  "23.49Z": [
+    "materiaux_construction"
+  ],
+  "23.51Z": [
+    "materiaux_construction"
+  ],
+  "23.52Z": [
+    "materiaux_construction"
+  ],
+  "23.61Z": [
+    "materiaux_construction"
+  ],
+  "23.62Z": [
+    "materiaux_construction"
+  ],
+  "23.63Z": [
+    "materiaux_construction"
+  ],
+  "23.64Z": [
+    "materiaux_construction"
+  ],
+  "23.65Z": [
+    "materiaux_construction"
+  ],
+  "23.69Z": [
+    "materiaux_construction"
+  ],
+  "23.70Z": [
+    "materiaux_construction"
+  ],
+  "23.91Z": [
+    "materiaux_construction"
+  ],
+  "23.99Z": [
+    "materiaux_construction"
+  ],
+  "24.10Z": [
+    "metallurgie"
+  ],
+  "24.20Z": [
+    "metallurgie"
+  ],
+  "24.31Z": [
+    "metallurgie"
+  ],
+  "24.32Z": [
+    "metallurgie"
+  ],
+  "24.33Z": [
+    "metallurgie"
+  ],
+  "24.34Z": [
+    "metallurgie"
+  ],
+  "24.41Z": [
+    "metallurgie",
+    "bijouterie_horlogerie"
+  ],
+  "24.42Z": [
+    "metallurgie"
+  ],
+  "24.43Z": [
+    "metallurgie"
+  ],
+  "24.44Z": [
+    "metallurgie"
+  ],
+  "24.45Z": [
+    "metallurgie"
+  ],
+  "24.46Z": [
+    "metallurgie"
+  ],
+  "24.51Z": [
+    "metallurgie"
+  ],
+  "24.52Z": [
+    "metallurgie"
+  ],
+  "24.53Z": [
+    "metallurgie"
+  ],
+  "24.54Z": [
+    "metallurgie"
+  ],
+  "25.11Z": [
+    "metallurgie"
+  ],
+  "25.12Z": [
+    "metallurgie"
+  ],
+  "25.21Z": [
+    "metallurgie"
+  ],
+  "25.29Z": [
+    "metallurgie"
+  ],
+  "25.30Z": [
+    "energie",
+    "metallurgie"
+  ],
+  "25.40Z": [
+    "metallurgie"
+  ],
+  "25.50A": [
+    "metallurgie"
+  ],
+  "25.50B": [
+    "metallurgie"
+  ],
+  "25.61Z": [
+    "metallurgie"
+  ],
+  "25.62A": [
+    "metallurgie"
+  ],
+  "25.62B": [
+    "metallurgie"
+  ],
+  "25.71Z": [
+    "metallurgie"
+  ],
+  "25.72Z": [
+    "metallurgie"
+  ],
+  "25.73A": [
+    "metallurgie"
+  ],
+  "25.73B": [
+    "metallurgie"
+  ],
+  "25.91Z": [
+    "metallurgie"
+  ],
+  "25.92Z": [
+    "metallurgie"
+  ],
+  "25.93Z": [
+    "textile_habillement",
+    "metallurgie"
+  ],
+  "25.94Z": [
+    "metallurgie"
+  ],
+  "25.99A": [
+    "textile_habillement",
+    "metallurgie"
+  ],
+  "25.99B": [
+    "metallurgie"
+  ],
+  "26.11Z": [
+    "electronique_machines"
+  ],
+  "26.12Z": [
+    "electronique_machines"
+  ],
+  "26.20Z": [
+    "electronique_machines"
+  ],
+  "26.30Z": [
+    "electronique_machines"
+  ],
+  "26.40Z": [
+    "electronique_machines"
+  ],
+  "26.51A": [
+    "electronique_machines"
+  ],
+  "26.51B": [
+    "electronique_machines"
+  ],
+  "26.52Z": [
+    "electronique_machines",
+    "bijouterie_horlogerie"
+  ],
+  "26.60Z": [
+    "electronique_machines",
+    "pharmacie_medical"
+  ],
+  "26.70Z": [
+    "electronique_machines"
+  ],
+  "26.80Z": [
+    "electronique_machines"
+  ],
+  "27.11Z": [
+    "electronique_machines"
+  ],
+  "27.12Z": [
+    "electronique_machines"
+  ],
+  "27.20Z": [
+    "electronique_machines"
+  ],
+  "27.31Z": [
+    "electronique_machines"
+  ],
+  "27.32Z": [
+    "electronique_machines"
+  ],
+  "27.33Z": [
+    "electronique_machines"
+  ],
+  "27.40Z": [
+    "electronique_machines"
+  ],
+  "27.51Z": [
+    "electronique_machines"
+  ],
+  "27.52Z": [
+    "electronique_machines"
+  ],
+  "27.90Z": [
+    "electronique_machines"
+  ],
+  "28.11Z": [
+    "electronique_machines"
+  ],
+  "28.12Z": [
+    "electronique_machines"
+  ],
+  "28.13Z": [
+    "electronique_machines"
+  ],
+  "28.14Z": [
+    "electronique_machines"
+  ],
+  "28.15Z": [
+    "electronique_machines"
+  ],
+  "28.21Z": [
+    "electronique_machines"
+  ],
+  "28.22Z": [
+    "transport_logistique",
+    "electronique_machines"
+  ],
+  "28.23Z": [
+    "electronique_machines"
+  ],
+  "28.24Z": [
+    "electronique_machines"
+  ],
+  "28.25Z": [
+    "electronique_machines"
+  ],
+  "28.29A": [
+    "electronique_machines"
+  ],
+  "28.29B": [
+    "electronique_machines"
+  ],
+  "28.30Z": [
+    "agriculture",
+    "electronique_machines"
+  ],
+  "28.41Z": [
+    "metallurgie",
+    "electronique_machines"
+  ],
+  "28.49Z": [
+    "electronique_machines"
+  ],
+  "28.91Z": [
+    "metallurgie",
+    "electronique_machines"
+  ],
+  "28.92Z": [
+    "industries_extractives",
+    "electronique_machines"
+  ],
+  "28.93Z": [
+    "electronique_machines"
+  ],
+  "28.94Z": [
+    "electronique_machines"
+  ],
+  "28.95Z": [
+    "electronique_machines"
+  ],
+  "28.96Z": [
+    "electronique_machines"
+  ],
+  "28.99A": [
+    "electronique_machines"
+  ],
+  "28.99B": [
+    "electronique_machines"
+  ],
+  "29.10Z": [
+    "automobile_transport_materiel"
+  ],
+  "29.20Z": [
+    "automobile_transport_materiel"
+  ],
+  "29.31Z": [
+    "electronique_machines",
+    "automobile_transport_materiel"
+  ],
+  "29.32Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.11Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.12Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.20Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.30Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.40Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.91Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.92Z": [
+    "automobile_transport_materiel"
+  ],
+  "30.99Z": [
+    "automobile_transport_materiel"
+  ],
+  "31.01Z": [
+    "meubles_autres_industries"
+  ],
+  "31.02Z": [
+    "meubles_autres_industries"
+  ],
+  "31.03Z": [
+    "meubles_autres_industries"
+  ],
+  "31.09A": [
+    "meubles_autres_industries"
+  ],
+  "31.09B": [
+    "meubles_autres_industries"
+  ],
+  "32.11Z": [
+    "meubles_autres_industries"
+  ],
+  "32.12Z": [
+    "textile_habillement",
+    "meubles_autres_industries",
+    "bijouterie_horlogerie"
+  ],
+  "32.13Z": [
+    "textile_habillement",
+    "meubles_autres_industries",
+    "bijouterie_horlogerie"
+  ],
+  "32.20Z": [
+    "meubles_autres_industries"
+  ],
+  "32.30Z": [
+    "textile_habillement",
+    "meubles_autres_industries"
+  ],
+  "32.40Z": [
+    "meubles_autres_industries"
+  ],
+  "32.50A": [
+    "meubles_autres_industries",
+    "pharmacie_medical"
+  ],
+  "32.50B": [
+    "meubles_autres_industries",
+    "pharmacie_medical"
+  ],
+  "32.91Z": [
+    "textile_habillement",
+    "meubles_autres_industries"
+  ],
+  "32.99Z": [
+    "meubles_autres_industries"
+  ],
+  "33.11Z": [
+    "reparation"
+  ],
+  "33.12Z": [
+    "reparation"
+  ],
+  "33.13Z": [
+    "reparation"
+  ],
+  "33.14Z": [
+    "reparation"
+  ],
+  "33.15Z": [
+    "reparation"
+  ],
+  "33.16Z": [
+    "reparation"
+  ],
+  "33.17Z": [
+    "reparation"
+  ],
+  "33.19Z": [
+    "reparation"
+  ],
+  "33.20A": [
+    "reparation"
+  ],
+  "33.20B": [
+    "reparation"
+  ],
+  "33.20C": [
+    "reparation"
+  ],
+  "33.20D": [
+    "reparation"
+  ],
+  "35.11Z": [
+    "energie"
+  ],
+  "35.12Z": [
+    "energie"
+  ],
+  "35.13Z": [
+    "energie"
+  ],
+  "35.14Z": [
+    "energie"
+  ],
+  "35.21Z": [
+    "energie"
+  ],
+  "35.22Z": [
+    "energie"
+  ],
+  "35.23Z": [
+    "energie"
+  ],
+  "35.30Z": [
+    "energie"
+  ],
+  "36.00Z": [
+    "eau_dechets"
+  ],
+  "37.00Z": [
+    "eau_dechets"
+  ],
+  "38.11Z": [
+    "eau_dechets"
+  ],
+  "38.12Z": [
+    "eau_dechets"
+  ],
+  "38.21Z": [
+    "eau_dechets"
+  ],
+  "38.22Z": [
+    "eau_dechets"
+  ],
+  "38.31Z": [
+    "eau_dechets"
+  ],
+  "38.32Z": [
+    "eau_dechets"
+  ],
+  "39.00Z": [
+    "eau_dechets"
+  ],
+  "41.10A": [
+    "construction",
+    "immobilier"
+  ],
+  "41.10B": [
+    "construction",
+    "immobilier"
+  ],
+  "41.10C": [
+    "construction",
+    "immobilier"
+  ],
+  "41.10D": [
+    "juridique",
+    "construction",
+    "immobilier"
+  ],
+  "41.20A": [
+    "construction"
+  ],
+  "41.20B": [
+    "construction"
+  ],
+  "42.11Z": [
+    "construction"
+  ],
+  "42.12Z": [
+    "construction"
+  ],
+  "42.13A": [
+    "construction"
+  ],
+  "42.13B": [
+    "construction"
+  ],
+  "42.21Z": [
+    "construction"
+  ],
+  "42.22Z": [
+    "telecommunications",
+    "construction"
+  ],
+  "42.91Z": [
+    "construction"
+  ],
+  "42.99Z": [
+    "construction"
+  ],
+  "43.11Z": [
+    "construction"
+  ],
+  "43.12A": [
+    "construction"
+  ],
+  "43.12B": [
+    "construction"
+  ],
+  "43.13Z": [
+    "construction"
+  ],
+  "43.21A": [
+    "construction"
+  ],
+  "43.21B": [
+    "construction"
+  ],
+  "43.22A": [
+    "energie",
+    "construction"
+  ],
+  "43.22B": [
+    "construction"
+  ],
+  "43.29A": [
+    "construction"
+  ],
+  "43.29B": [
+    "construction"
+  ],
+  "43.31Z": [
+    "construction"
+  ],
+  "43.32A": [
+    "construction"
+  ],
+  "43.32B": [
+    "construction"
+  ],
+  "43.32C": [
+    "construction"
+  ],
+  "43.33Z": [
+    "construction"
+  ],
+  "43.34Z": [
+    "construction"
+  ],
+  "43.39Z": [
+    "construction"
+  ],
+  "43.91A": [
+    "construction"
+  ],
+  "43.91B": [
+    "construction"
+  ],
+  "43.99A": [
+    "construction"
+  ],
+  "43.99B": [
+    "construction"
+  ],
+  "43.99C": [
+    "construction"
+  ],
+  "43.99D": [
+    "construction"
+  ],
+  "43.99E": [
+    "construction"
+  ],
+  "45.11Z": [
+    "commerce_automobile"
+  ],
+  "45.19Z": [
+    "commerce_automobile"
+  ],
+  "45.20A": [
+    "commerce_automobile"
+  ],
+  "45.20B": [
+    "commerce_automobile"
+  ],
+  "45.31Z": [
+    "commerce_gros",
+    "commerce_automobile"
+  ],
+  "45.32Z": [
+    "commerce_detail",
+    "commerce_automobile"
+  ],
+  "45.40Z": [
+    "commerce_automobile"
+  ],
+  "46.11Z": [
+    "agriculture",
+    "commerce_gros"
+  ],
+  "46.12A": [
+    "commerce_gros"
+  ],
+  "46.12B": [
+    "commerce_gros"
+  ],
+  "46.13Z": [
+    "commerce_gros"
+  ],
+  "46.14Z": [
+    "commerce_gros"
+  ],
+  "46.15Z": [
+    "commerce_gros"
+  ],
+  "46.16Z": [
+    "textile_habillement",
+    "commerce_gros",
+    "mode"
+  ],
+  "46.17A": [
+    "commerce_gros"
+  ],
+  "46.17B": [
+    "commerce_gros"
+  ],
+  "46.18Z": [
+    "commerce_gros"
+  ],
+  "46.19A": [
+    "commerce_gros"
+  ],
+  "46.19B": [
+    "commerce_gros"
+  ],
+  "46.21Z": [
+    "commerce_gros"
+  ],
+  "46.22Z": [
+    "commerce_gros"
+  ],
+  "46.23Z": [
+    "commerce_gros"
+  ],
+  "46.24Z": [
+    "commerce_gros"
+  ],
+  "46.31Z": [
+    "commerce_gros"
+  ],
+  "46.32A": [
+    "commerce_gros"
+  ],
+  "46.32B": [
+    "commerce_gros"
+  ],
+  "46.32C": [
+    "commerce_gros"
+  ],
+  "46.33Z": [
+    "commerce_gros"
+  ],
+  "46.34Z": [
+    "commerce_gros",
+    "boissons_vins_spiritueux"
+  ],
+  "46.35Z": [
+    "commerce_gros"
+  ],
+  "46.36Z": [
+    "commerce_gros"
+  ],
+  "46.37Z": [
+    "commerce_gros"
+  ],
+  "46.38A": [
+    "commerce_gros"
+  ],
+  "46.38B": [
+    "commerce_gros"
+  ],
+  "46.39A": [
+    "commerce_gros"
+  ],
+  "46.39B": [
+    "commerce_gros"
+  ],
+  "46.41Z": [
+    "commerce_gros"
+  ],
+  "46.42Z": [
+    "textile_habillement",
+    "commerce_gros",
+    "mode"
+  ],
+  "46.43Z": [
+    "commerce_gros"
+  ],
+  "46.44Z": [
+    "commerce_gros"
+  ],
+  "46.45Z": [
+    "commerce_gros",
+    "cosmetique_parfumerie"
+  ],
+  "46.46Z": [
+    "commerce_gros",
+    "pharmacie_medical"
+  ],
+  "46.47Z": [
+    "commerce_gros"
+  ],
+  "46.48Z": [
+    "meubles_autres_industries",
+    "commerce_gros",
+    "bijouterie_horlogerie"
+  ],
+  "46.49Z": [
+    "commerce_gros"
+  ],
+  "46.51Z": [
+    "commerce_gros"
+  ],
+  "46.52Z": [
+    "commerce_gros"
+  ],
+  "46.61Z": [
+    "agriculture",
+    "commerce_gros"
+  ],
+  "46.62Z": [
+    "commerce_gros"
+  ],
+  "46.63Z": [
+    "industries_extractives",
+    "construction",
+    "commerce_gros"
+  ],
+  "46.64Z": [
+    "textile_habillement",
+    "commerce_gros"
+  ],
+  "46.65Z": [
+    "commerce_gros"
+  ],
+  "46.66Z": [
+    "commerce_gros"
+  ],
+  "46.69A": [
+    "commerce_gros"
+  ],
+  "46.69B": [
+    "commerce_gros"
+  ],
+  "46.69C": [
+    "commerce_gros"
+  ],
+  "46.71Z": [
+    "commerce_gros"
+  ],
+  "46.72Z": [
+    "industries_extractives",
+    "commerce_gros"
+  ],
+  "46.73A": [
+    "commerce_gros"
+  ],
+  "46.73B": [
+    "commerce_gros"
+  ],
+  "46.74A": [
+    "commerce_gros"
+  ],
+  "46.74B": [
+    "commerce_gros"
+  ],
+  "46.75Z": [
+    "commerce_gros"
+  ],
+  "46.76Z": [
+    "commerce_gros"
+  ],
+  "46.77Z": [
+    "commerce_gros"
+  ],
+  "46.90Z": [
+    "commerce_gros"
+  ],
+  "47.11A": [
+    "commerce_detail"
+  ],
+  "47.11B": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.11C": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.11D": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.11E": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.11F": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.19A": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.19B": [
+    "commerce_detail",
+    "grande_distribution"
+  ],
+  "47.21Z": [
+    "commerce_detail"
+  ],
+  "47.22Z": [
+    "commerce_detail"
+  ],
+  "47.23Z": [
+    "commerce_detail"
+  ],
+  "47.24Z": [
+    "agroalimentaire",
+    "commerce_detail"
+  ],
+  "47.25Z": [
+    "commerce_detail",
+    "boissons_vins_spiritueux"
+  ],
+  "47.26Z": [
+    "commerce_detail"
+  ],
+  "47.29Z": [
+    "commerce_detail"
+  ],
+  "47.30Z": [
+    "commerce_detail"
+  ],
+  "47.41Z": [
+    "commerce_detail"
+  ],
+  "47.42Z": [
+    "commerce_detail"
+  ],
+  "47.43Z": [
+    "commerce_detail"
+  ],
+  "47.51Z": [
+    "commerce_detail"
+  ],
+  "47.52A": [
+    "commerce_detail"
+  ],
+  "47.52B": [
+    "commerce_detail"
+  ],
+  "47.53Z": [
+    "commerce_detail"
+  ],
+  "47.54Z": [
+    "commerce_detail"
+  ],
+  "47.59A": [
+    "commerce_detail"
+  ],
+  "47.59B": [
+    "commerce_detail"
+  ],
+  "47.61Z": [
+    "commerce_detail"
+  ],
+  "47.62Z": [
+    "commerce_detail"
+  ],
+  "47.63Z": [
+    "commerce_detail"
+  ],
+  "47.64Z": [
+    "commerce_detail"
+  ],
+  "47.65Z": [
+    "commerce_detail"
+  ],
+  "47.71Z": [
+    "textile_habillement",
+    "commerce_detail",
+    "mode"
+  ],
+  "47.72A": [
+    "textile_habillement",
+    "commerce_detail",
+    "mode"
+  ],
+  "47.72B": [
+    "commerce_detail",
+    "mode",
+    "maroquinerie_cuir"
+  ],
+  "47.73Z": [
+    "commerce_detail",
+    "pharmacie_medical"
+  ],
+  "47.74Z": [
+    "commerce_detail",
+    "pharmacie_medical"
+  ],
+  "47.75Z": [
+    "commerce_detail",
+    "cosmetique_parfumerie"
+  ],
+  "47.76Z": [
+    "commerce_detail"
+  ],
+  "47.77Z": [
+    "meubles_autres_industries",
+    "commerce_detail",
+    "bijouterie_horlogerie"
+  ],
+  "47.78A": [
+    "pharmacie_medical",
+    "commerce_detail"
+  ],
+  "47.78B": [
+    "commerce_detail"
+  ],
+  "47.78C": [
+    "commerce_detail",
+    "art_antiquites"
+  ],
+  "47.79Z": [
+    "commerce_detail",
+    "art_antiquites"
+  ],
+  "47.81Z": [
+    "commerce_detail"
+  ],
+  "47.82Z": [
+    "textile_habillement",
+    "commerce_detail",
+    "mode"
+  ],
+  "47.89Z": [
+    "commerce_detail"
+  ],
+  "47.91A": [
+    "commerce_detail"
+  ],
+  "47.91B": [
+    "commerce_detail"
+  ],
+  "47.99A": [
+    "commerce_detail"
+  ],
+  "47.99B": [
+    "commerce_detail"
+  ],
+  "49.10Z": [
+    "transport_logistique"
+  ],
+  "49.20Z": [
+    "transport_logistique"
+  ],
+  "49.31Z": [
+    "transport_logistique"
+  ],
+  "49.32Z": [
+    "transport_logistique"
+  ],
+  "49.39A": [
+    "transport_logistique"
+  ],
+  "49.39B": [
+    "transport_logistique"
+  ],
+  "49.39C": [
+    "transport_logistique"
+  ],
+  "49.41A": [
+    "transport_logistique"
+  ],
+  "49.41B": [
+    "transport_logistique"
+  ],
+  "49.41C": [
+    "transport_logistique"
+  ],
+  "49.42Z": [
+    "transport_logistique"
+  ],
+  "49.50Z": [
+    "transport_logistique"
+  ],
+  "50.10Z": [
+    "transport_logistique"
+  ],
+  "50.20Z": [
+    "transport_logistique"
+  ],
+  "50.30Z": [
+    "transport_logistique"
+  ],
+  "50.40Z": [
+    "transport_logistique"
+  ],
+  "51.10Z": [
+    "transport_logistique"
+  ],
+  "51.21Z": [
+    "transport_logistique"
+  ],
+  "51.22Z": [
+    "transport_logistique"
+  ],
+  "52.10A": [
+    "transport_logistique"
+  ],
+  "52.10B": [
+    "transport_logistique"
+  ],
+  "52.21Z": [
+    "transport_logistique"
+  ],
+  "52.22Z": [
+    "transport_logistique"
+  ],
+  "52.23Z": [
+    "transport_logistique"
+  ],
+  "52.24A": [
+    "transport_logistique"
+  ],
+  "52.24B": [
+    "transport_logistique"
+  ],
+  "52.29A": [
+    "transport_logistique"
+  ],
+  "52.29B": [
+    "transport_logistique"
+  ],
+  "53.10Z": [
+    "transport_logistique"
+  ],
+  "53.20Z": [
+    "transport_logistique"
+  ],
+  "55.10Z": [
+    "hebergement_restauration"
+  ],
+  "55.20Z": [
+    "hebergement_restauration"
+  ],
+  "55.30Z": [
+    "hebergement_restauration"
+  ],
+  "55.90Z": [
+    "hebergement_restauration"
+  ],
+  "56.10A": [
+    "hebergement_restauration"
+  ],
+  "56.10B": [
+    "hebergement_restauration"
+  ],
+  "56.10C": [
+    "hebergement_restauration"
+  ],
+  "56.21Z": [
+    "hebergement_restauration"
+  ],
+  "56.29A": [
+    "hebergement_restauration"
+  ],
+  "56.29B": [
+    "hebergement_restauration"
+  ],
+  "56.30Z": [
+    "hebergement_restauration"
+  ],
+  "58.11Z": [
+    "edition_audiovisuel"
+  ],
+  "58.12Z": [
+    "edition_audiovisuel"
+  ],
+  "58.13Z": [
+    "edition_audiovisuel",
+    "medias_presse"
+  ],
+  "58.14Z": [
+    "edition_audiovisuel",
+    "medias_presse"
+  ],
+  "58.19Z": [
+    "edition_audiovisuel"
+  ],
+  "58.21Z": [
+    "edition_audiovisuel",
+    "informatique"
+  ],
+  "58.29A": [
+    "edition_audiovisuel",
+    "informatique"
+  ],
+  "58.29B": [
+    "edition_audiovisuel",
+    "informatique"
+  ],
+  "58.29C": [
+    "edition_audiovisuel",
+    "informatique"
+  ],
+  "59.11A": [
+    "edition_audiovisuel"
+  ],
+  "59.11B": [
+    "edition_audiovisuel",
+    "marketing_communication"
+  ],
+  "59.11C": [
+    "edition_audiovisuel"
+  ],
+  "59.12Z": [
+    "edition_audiovisuel"
+  ],
+  "59.13A": [
+    "edition_audiovisuel"
+  ],
+  "59.13B": [
+    "edition_audiovisuel"
+  ],
+  "59.14Z": [
+    "edition_audiovisuel"
+  ],
+  "59.20Z": [
+    "edition_audiovisuel"
+  ],
+  "60.10Z": [
+    "edition_audiovisuel",
+    "medias_presse"
+  ],
+  "60.20A": [
+    "edition_audiovisuel",
+    "medias_presse"
+  ],
+  "60.20B": [
+    "edition_audiovisuel",
+    "medias_presse"
+  ],
+  "61.10Z": [
+    "telecommunications"
+  ],
+  "61.20Z": [
+    "telecommunications"
+  ],
+  "61.30Z": [
+    "telecommunications"
+  ],
+  "61.90Z": [
+    "telecommunications"
+  ],
+  "62.01Z": [
+    "informatique"
+  ],
+  "62.02A": [
+    "informatique"
+  ],
+  "62.02B": [
+    "informatique"
+  ],
+  "62.03Z": [
+    "informatique"
+  ],
+  "62.09Z": [
+    "informatique"
+  ],
+  "63.11Z": [
+    "informatique"
+  ],
+  "63.12Z": [
+    "informatique"
+  ],
+  "63.91Z": [
+    "medias_presse"
+  ],
+  "63.99Z": [
+    "edition_audiovisuel"
+  ],
+  "64.11Z": [
+    "finance"
+  ],
+  "64.19Z": [
+    "finance",
+    "fintech"
+  ],
+  "64.20Z": [
+    "finance"
+  ],
+  "64.30Z": [
+    "finance",
+    "fintech"
+  ],
+  "64.91Z": [
+    "finance"
+  ],
+  "64.92Z": [
+    "finance",
+    "fintech"
+  ],
+  "64.99Z": [
+    "assurance",
+    "fintech",
+    "finance"
+  ],
+  "65.11Z": [
+    "assurance"
+  ],
+  "65.12Z": [
+    "assurance"
+  ],
+  "65.20Z": [
+    "assurance"
+  ],
+  "65.30Z": [
+    "assurance"
+  ],
+  "66.11Z": [
+    "finance"
+  ],
+  "66.12Z": [
+    "finance",
+    "fintech"
+  ],
+  "66.19A": [
+    "finance",
+    "juridique"
+  ],
+  "66.19B": [
+    "assurance",
+    "fintech",
+    "finance"
+  ],
+  "66.21Z": [
+    "assurance"
+  ],
+  "66.22Z": [
+    "assurance"
+  ],
+  "66.29Z": [
+    "assurance"
+  ],
+  "66.30Z": [
+    "finance",
+    "fintech"
+  ],
+  "68.10Z": [
+    "immobilier"
+  ],
+  "68.20A": [
+    "immobilier"
+  ],
+  "68.20B": [
+    "immobilier"
+  ],
+  "68.31Z": [
+    "immobilier"
+  ],
+  "68.32A": [
+    "immobilier"
+  ],
+  "68.32B": [
+    "immobilier",
+    "juridique"
+  ],
+  "69.10Z": [
+    "juridique"
+  ],
+  "69.20Z": [
+    "comptable"
+  ],
+  "70.10Z": [
+    "conseil_gestion_entreprise"
+  ],
+  "70.21Z": [
+    "marketing_communication"
+  ],
+  "70.22Z": [
+    "conseil_gestion_entreprise"
+  ],
+  "71.11Z": [
+    "architecture_ingenierie"
+  ],
+  "71.12A": [
+    "architecture_ingenierie"
+  ],
+  "71.12B": [
+    "architecture_ingenierie"
+  ],
+  "71.20A": [
+    "architecture_ingenierie"
+  ],
+  "71.20B": [
+    "architecture_ingenierie"
+  ],
+  "72.11Z": [
+    "recherche_developpement"
+  ],
+  "72.19Z": [
+    "recherche_developpement"
+  ],
+  "72.20Z": [
+    "recherche_developpement"
+  ],
+  "73.11Z": [
+    "marketing_communication"
+  ],
+  "73.12Z": [
+    "marketing_communication"
+  ],
+  "73.20Z": [
+    "marketing_communication"
+  ],
+  "74.10Z": [
+    "design_creation"
+  ],
+  "74.20Z": [
+    "design_creation"
+  ],
+  "74.30Z": [
+    "design_creation"
+  ],
+  "74.90A": [
+    "architecture_ingenierie"
+  ],
+  "74.90B": [
+    "conseil_gestion_entreprise"
+  ],
+  "75.00Z": [
+    "veterinaire"
+  ],
+  "77.11A": [
+    "location_biens"
+  ],
+  "77.11B": [
+    "location_biens"
+  ],
+  "77.12Z": [
+    "location_biens"
+  ],
+  "77.21Z": [
+    "location_biens"
+  ],
+  "77.22Z": [
+    "location_biens"
+  ],
+  "77.29Z": [
+    "location_biens"
+  ],
+  "77.31Z": [
+    "agriculture",
+    "location_biens"
+  ],
+  "77.32Z": [
+    "location_biens"
+  ],
+  "77.33Z": [
+    "location_biens"
+  ],
+  "77.34Z": [
+    "location_biens"
+  ],
+  "77.35Z": [
+    "transport_logistique",
+    "location_biens"
+  ],
+  "77.39Z": [
+    "location_biens"
+  ],
+  "77.40Z": [
+    "location_biens"
+  ],
+  "78.10Z": [
+    "ressources_humaines_interim"
+  ],
+  "78.20Z": [
+    "ressources_humaines_interim"
+  ],
+  "78.30Z": [
+    "ressources_humaines_interim"
+  ],
+  "79.11Z": [
+    "voyage"
+  ],
+  "79.12Z": [
+    "voyage"
+  ],
+  "79.90Z": [
+    "voyage"
+  ],
+  "80.10Z": [
+    "securite_enquete"
+  ],
+  "80.20Z": [
+    "securite_enquete"
+  ],
+  "80.30Z": [
+    "securite_enquete"
+  ],
+  "81.10Z": [
+    "services_batiments_paysage"
+  ],
+  "81.21Z": [
+    "services_batiments_paysage"
+  ],
+  "81.22Z": [
+    "services_batiments_paysage"
+  ],
+  "81.29A": [
+    "services_batiments_paysage"
+  ],
+  "81.29B": [
+    "services_batiments_paysage"
+  ],
+  "81.30Z": [
+    "services_batiments_paysage"
+  ],
+  "82.11Z": [
+    "administratif_soutien"
+  ],
+  "82.19Z": [
+    "administratif_soutien"
+  ],
+  "82.20Z": [
+    "administratif_soutien"
+  ],
+  "82.30Z": [
+    "evenementiel"
+  ],
+  "82.91Z": [
+    "finance",
+    "fintech"
+  ],
+  "82.92Z": [
+    "administratif_soutien"
+  ],
+  "82.99Z": [
+    "administratif_soutien"
+  ],
+  "84.11Z": [
+    "administration_publique"
+  ],
+  "84.12Z": [
+    "administration_publique"
+  ],
+  "84.13Z": [
+    "administration_publique"
+  ],
+  "84.21Z": [
+    "administration_publique"
+  ],
+  "84.22Z": [
+    "administration_publique"
+  ],
+  "84.23Z": [
+    "administration_publique"
+  ],
+  "84.24Z": [
+    "administration_publique"
+  ],
+  "84.25Z": [
+    "administration_publique"
+  ],
+  "84.30A": [
+    "administration_publique"
+  ],
+  "84.30B": [
+    "administration_publique"
+  ],
+  "84.30C": [
+    "administration_publique"
+  ],
+  "85.10Z": [
+    "enseignement"
+  ],
+  "85.20Z": [
+    "enseignement"
+  ],
+  "85.31Z": [
+    "enseignement"
+  ],
+  "85.32Z": [
+    "enseignement"
+  ],
+  "85.41Z": [
+    "enseignement"
+  ],
+  "85.42Z": [
+    "enseignement"
+  ],
+  "85.51Z": [
+    "enseignement"
+  ],
+  "85.52Z": [
+    "enseignement"
+  ],
+  "85.53Z": [
+    "enseignement"
+  ],
+  "85.59A": [
+    "enseignement"
+  ],
+  "85.59B": [
+    "enseignement"
+  ],
+  "85.60Z": [
+    "enseignement"
+  ],
+  "86.10Z": [
+    "sante"
+  ],
+  "86.21Z": [
+    "sante"
+  ],
+  "86.22A": [
+    "sante"
+  ],
+  "86.22B": [
+    "sante"
+  ],
+  "86.22C": [
+    "sante"
+  ],
+  "86.23Z": [
+    "sante"
+  ],
+  "86.90A": [
+    "sante"
+  ],
+  "86.90B": [
+    "sante"
+  ],
+  "86.90C": [
+    "finance",
+    "sante"
+  ],
+  "86.90D": [
+    "sante"
+  ],
+  "86.90E": [
+    "sante"
+  ],
+  "86.90F": [
+    "sante"
+  ],
+  "87.10A": [
+    "action_sociale"
+  ],
+  "87.10B": [
+    "action_sociale"
+  ],
+  "87.10C": [
+    "action_sociale"
+  ],
+  "87.20A": [
+    "action_sociale"
+  ],
+  "87.20B": [
+    "action_sociale"
+  ],
+  "87.30A": [
+    "action_sociale"
+  ],
+  "87.30B": [
+    "action_sociale"
+  ],
+  "87.90A": [
+    "action_sociale"
+  ],
+  "87.90B": [
+    "action_sociale"
+  ],
+  "88.10A": [
+    "action_sociale"
+  ],
+  "88.10B": [
+    "action_sociale"
+  ],
+  "88.10C": [
+    "action_sociale"
+  ],
+  "88.91A": [
+    "action_sociale"
+  ],
+  "88.91B": [
+    "action_sociale"
+  ],
+  "88.99A": [
+    "action_sociale"
+  ],
+  "88.99B": [
+    "action_sociale"
+  ],
+  "90.01Z": [
+    "arts_spectacles"
+  ],
+  "90.02Z": [
+    "arts_spectacles"
+  ],
+  "90.03A": [
+    "arts_spectacles",
+    "art_antiquites"
+  ],
+  "90.03B": [
+    "arts_spectacles"
+  ],
+  "90.04Z": [
+    "arts_spectacles"
+  ],
+  "91.01Z": [
+    "arts_spectacles"
+  ],
+  "91.02Z": [
+    "art_antiquites",
+    "arts_spectacles"
+  ],
+  "91.03Z": [
+    "arts_spectacles"
+  ],
+  "91.04Z": [
+    "arts_spectacles"
+  ],
+  "92.00Z": [
+    "sport_loisirs"
+  ],
+  "93.11Z": [
+    "sport_loisirs"
+  ],
+  "93.12Z": [
+    "sport_loisirs"
+  ],
+  "93.13Z": [
+    "sport_loisirs"
+  ],
+  "93.19Z": [
+    "sport_loisirs"
+  ],
+  "93.21Z": [
+    "sport_loisirs"
+  ],
+  "93.29Z": [
+    "sport_loisirs"
+  ],
+  "94.11Z": [
+    "associatif"
+  ],
+  "94.12Z": [
+    "associatif"
+  ],
+  "94.20Z": [
+    "associatif"
+  ],
+  "94.91Z": [
+    "associatif"
+  ],
+  "94.92Z": [
+    "associatif"
+  ],
+  "94.99Z": [
+    "associatif"
+  ],
+  "95.11Z": [
+    "reparation"
+  ],
+  "95.12Z": [
+    "reparation"
+  ],
+  "95.21Z": [
+    "reparation"
+  ],
+  "95.22Z": [
+    "reparation"
+  ],
+  "95.23Z": [
+    "textile_habillement",
+    "mode",
+    "maroquinerie_cuir",
+    "reparation"
+  ],
+  "95.24Z": [
+    "reparation"
+  ],
+  "95.25Z": [
+    "meubles_autres_industries",
+    "bijouterie_horlogerie",
+    "reparation"
+  ],
+  "95.29Z": [
+    "reparation"
+  ],
+  "96.01A": [
+    "services_personnels"
+  ],
+  "96.01B": [
+    "services_personnels"
+  ],
+  "96.02A": [
+    "services_personnels"
+  ],
+  "96.02B": [
+    "services_personnels",
+    "cosmetique_parfumerie"
+  ],
+  "96.03Z": [
+    "services_personnels"
+  ],
+  "96.04Z": [
+    "cosmetique_parfumerie",
+    "services_personnels"
+  ],
+  "96.09Z": [
+    "services_personnels"
+  ],
+  "97.00Z": [
+    "menages_employeurs"
+  ],
+  "98.10Z": [
+    "menages_employeurs"
+  ],
+  "98.20Z": [
+    "menages_employeurs"
+  ],
+  "99.00Z": [
+    "organisations_extraterritoriales"
+  ]
+}
